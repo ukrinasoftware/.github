@@ -1,9 +1,9 @@
-## Ukrinasoft                                                                                                                                                                                                                                                                                                                                                                                                                                                                           
+## Ukrinasoftware
 
 
 **Software that flows. Solutions that adapt.**
 
-Ukrinasoft is a software company founded by [Indy Jones](https://github.com/indyjonesnl/) with a simple mission: deliver practical, well-crafted software solutions that serve real needs.
+Ukrinasoftware is a software company founded by [Indy Jones](https://github.com/indyjonesnl/) with a simple mission: deliver practical, well-crafted software solutions that serve real needs.
 
 ### What we do
 
@@ -13,7 +13,7 @@ We build and maintain software for our clients, helping them get the most out of
 
 Take a look at our work at [ukrinasoftware.github.io](https://ukrinasoftware.github.io/).
 
-### Why "Ukrinasoft"?
+### Why "Ukrinasoftware"?
 
 The name comes from the **Ukrina**, a river in Bosnia. Rivers carve their path through the landscape — they adapt, reshape, and find a way forward no matter the terrain. That's how we think about software. It should adapt to the landscape it operates in, adjusting to demand and growing with the people who use it. No rigid blueprints, just solutions that flow naturally from the problem at hand.
 
